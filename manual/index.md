@@ -4,6 +4,8 @@ Status: hidden
 
 # Lyso-IP QC Framework: User Manual
 
+Scores Lyso-IP pulldowns: classifies each protein as a real interactor, a non-interactor, or inconclusive. With 20+ reviewed runs, also flags new runs that statistically don't match the reviewed ones.
+
 ## Contents
 
 1. [Getting started]({filename}01-getting-started.md)
@@ -12,5 +14,6 @@ Status: hidden
 4. [Browsing proteins and peptides]({filename}04-browsing-proteins-and-peptides.md)
 5. [Review queue]({filename}05-review-queue.md)
 6. [Trends]({filename}06-trends.md)
+7. [Automatic bad-run detection]({filename}07-automatic-bad-run-detection.md)
 
-Screenshots use a synthetic demo dataset: three Lyso-IP runs built from real lysosome and mitochondria marker gene symbols. Regenerate it with `scripts/generate_demo_dataset.py` and `e2e/manual-tour/manual-tour.spec.ts`.
+Screenshots: synthetic demo dataset, three Lyso-IP runs, real lysosome/mitochondria marker gene symbols. Regenerate: `scripts/generate_demo_dataset.py`, `e2e/manual-tour/manual-tour.spec.ts`.

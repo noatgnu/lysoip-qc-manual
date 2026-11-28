@@ -13,14 +13,10 @@ Title: Review queue
 
 ![Run flagged as a bad example](images/review-queue-run-c-flagged-bad.png)
 
-## Run-quality test
+## Run quality
 
-Each run's Stage results table includes a `run_quality` field, computed from trust/reject labels on other runs:
+Every run's **Quality checks** table shows a **Run quality** row, judged against other runs' trust/reject labels:
 
-- With 5+ trusted and 5+ rejected runs, it fits a supervised model and reports `good_ip_probability`.
-- With 20+ trusted runs (and fewer than 5 rejected), it runs a Hotelling's T² test against the trusted runs and reports `outlier_pvalue` and `is_outlier`.
-- Below both thresholds, it reports `insufficient_training_data`.
-
-![Hotelling's T2 outlier result](images/run-detail-hotelling-outlier-result.png)
-
-In the screenshot above, the cryopreserved (weak IP) run is flagged `is_outlier: true` against a reference population of 20 trusted runs.
+- With 5+ trusted and 5+ rejected runs: a trained model's probability that this is a good IP.
+- With 20+ trusted runs (fewer than 5 rejected): a statistical outlier test against the trusted runs. See [Automatic bad-run detection]({filename}07-automatic-bad-run-detection.md) for a full walkthrough.
+- Below both thresholds: not enough labeled runs yet.

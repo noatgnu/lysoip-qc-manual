@@ -9,8 +9,7 @@ On the run detail page, under **Run scoring**:
 1. Select a scoring method (default: **Automatic (pattern-based)**).
 2. Set msqrob2 options if needed: imputation method, minimum per-group completeness.
 3. Click **Run scoring**.
-
-A flash message confirms the task was enqueued. Scoring runs in the background; reload the page to check progress.
+4. Reload the page to check progress.
 
 ![Scoring enqueued](images/run-detail-scoring-triggered.png)
 
@@ -27,24 +26,24 @@ Metrics and the tool behind each one:
 
 ## Stage results
 
-Once scoring finishes, check **Stage results**: one row per pipeline stage, with status (pass/flag/halt) and a detail blob.
-
 ![Stage results](images/stage-results-run-a.png)
+
+*One row per stage. Status: pass/flag/halt.*
 
 ## Protein results table
 
-One row per protein: every metric column, composite rank, and a Result classification (Positive / Negative candidate / Nonsignificant). Click a column header to sort. Use the filter panel above the table to range-filter any metric or restrict to curated-organelle-list members.
+Click a column header to sort. Use the filter panel above the table to range-filter any metric or restrict to curated-organelle-list members.
 
-![Protein results table, strong run](images/protein-table-run-a.png)
+![Protein results table, strong run, filtered to organelle markers](images/protein-table-run-a.png)
 
-![Protein results table, weak run](images/protein-table-run-c.png)
+![Protein results table, weak run, filtered to organelle markers](images/protein-table-run-c.png)
+
+*Filtered to curated organelle list members, sorted by composite rank. Result: Positive / Negative candidate / Nonsignificant. GO enrichment shows `-` throughout: see [index]({filename}index.md).*
 
 ## Quality checks and organelle match
-
-**Quality checks**: the ROAST whole-run validity test and an organelle-marker enrichment summary.
-
-**Organelle match, all curated lists**: tests Positive/Negative candidates against every imported organelle list, BH-FDR corrected, best match first.
 
 ![Organelle match table](images/organelle-match-table-run-a.png)
 
 ![Organelle match chart](images/organelle-chart-run-a.png)
+
+*Quality checks: ROAST validity, organelle enrichment, run quality (see [Automatic bad-run detection]({filename}07-automatic-bad-run-detection.md)). Organelle match: every curated list, best match first.*

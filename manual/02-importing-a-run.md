@@ -21,9 +21,9 @@ Title: Importing a run
 
 ![Import step 2: mapping to IP/WCL groups](images/import-step2-mapping.png)
 
-This creates the run and its samples. No abundance data exists yet.
-
 ![Run detail right after creation](images/run-detail-created.png)
+
+*The run and its samples now exist. No abundance data yet.*
 
 ## Step 3: upload abundance data
 
@@ -34,9 +34,8 @@ On the run detail page:
 
 ![Files chosen, before upload](images/run-detail-files-selected.png)
 
-3. Click **Upload**.
-
-The page reloads itself once ingestion finishes. Confirm it worked on the **Proteins** page, filtered to this run:
+3. Click **Upload**. The page reloads itself once ingestion finishes.
+4. Confirm it worked on the **Proteins** page, filtered to this run.
 
 ![Protein list filtered to this run, after upload](images/protein-list-after-upload.png)
 
