@@ -1,7 +1,5 @@
 Title: Browsing proteins and peptides
 
-# Browsing proteins and peptides
-
 ## Protein list
 
 1. Click **Proteins**.

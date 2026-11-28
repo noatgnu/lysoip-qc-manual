@@ -1,7 +1,5 @@
 Title: Getting started
 
-# Getting started
-
 ## Sign in
 
 1. Go to `/accounts/login/`.

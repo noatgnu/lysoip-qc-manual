@@ -1,7 +1,5 @@
 Title: Importing a run
 
-# Importing a run
-
 ## Step 1: upload SDRF
 
 1. Click **Import analysis**.

@@ -1,7 +1,5 @@
 Title: Scoring and results
 
-# Scoring and results
-
 ## Trigger scoring
 
 On the run detail page, under **Run scoring**:

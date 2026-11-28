@@ -1,7 +1,5 @@
 Title: Review queue
 
-# Review queue
-
 1. Click **Run quality**.
 2. Find the run in the list.
 3. Click **Mark as good example** to trust it as a reference, or **Flag as bad example** to reject it.
