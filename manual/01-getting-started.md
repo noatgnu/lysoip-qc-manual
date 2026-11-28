@@ -1,5 +1,7 @@
 Title: Getting started
 
+*Work in progress.*
+
 ## Sign in
 
 1. Go to `/accounts/login/`.

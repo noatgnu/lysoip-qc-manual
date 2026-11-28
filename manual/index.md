@@ -2,6 +2,8 @@ Title: Lyso-IP QC Framework: User Manual
 Slug: index
 Status: hidden
 
+Work in progress. Content and screenshots may be incomplete or out of date.
+
 Scores Lyso-IP pulldowns: classifies each protein as a real interactor, a non-interactor, or inconclusive. With 20+ reviewed runs, also flags new runs that statistically don't match the reviewed ones.
 
 ## Contents

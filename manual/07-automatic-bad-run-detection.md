@@ -1,5 +1,7 @@
 Title: Automatic bad-run detection
 
+*Work in progress.*
+
 ## Build a trusted reference population
 
 1. Score each reference run (see [Scoring and results]({filename}03-scoring-and-results.md)).

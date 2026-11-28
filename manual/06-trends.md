@@ -1,5 +1,7 @@
 Title: Trends
 
+*Work in progress.*
+
 1. Click **Trends**.
 2. Select a metric from the dropdown to switch the plot.
 

@@ -1,9 +1,11 @@
 Title: Review queue
 
+*Work in progress.*
+
 1. Click **Run quality**.
 2. Find the run in the list.
 3. Click **Mark as good example** to trust it as a reference, or **Flag as bad example** to reject it.
-4. Click **Revoke decision** or **Un-reject** to undo either action.
+4. Click **Revoke decision** to undo either action.
 
 ![Review queue, nothing labeled yet](images/review-queue-unlabeled.png)
 

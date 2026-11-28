@@ -1,5 +1,7 @@
 Title: Scoring and results
 
+*Work in progress.*
+
 ## Trigger scoring
 
 On the run detail page, under **Run scoring**:
