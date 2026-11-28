@@ -1,4 +1,4 @@
-Title: Lyso-IP QC Framework: User Manual
+Title: Lyso-IP QC Framework: User Manual (Work in progress)
 Slug: index
 Status: hidden
 
