@@ -14,8 +14,12 @@ Title: Automatic bad-run detection
 
 Quality checks table, Run quality row: Hotelling's T² test against the trusted runs.
 
+![A held-out good run, never labeled, consistent with 20 trusted references](images/quality-checks-good-consistent.png)
+
+*Never manually labeled. Consistent with the trusted runs (p=0.967023).*
+
 ![A weak IP run flagged as a statistical outlier against 20 trusted references](images/quality-checks-hotelling-outlier.png)
 
-*Flagged as an outlier vs. 20 trusted runs. Not manually rejected.*
+*Not manually rejected. Flagged as an outlier vs. the trusted runs (p=0.000001).*
 
 Fewer than 20 trusted, or 5+ of both trusted and rejected: see [Review queue]({filename}05-review-queue.md).
